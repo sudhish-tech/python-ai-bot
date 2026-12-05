@@ -1,0 +1,139 @@
+{
+  "name": "Saw",
+  "timezone": "Asia/Kolkata",
+  "intents": [
+    {
+      "name": "greeting",
+      "topic": "",
+      "examples": ["hi", "hello", "hey", "hey there", "good morning", "good evening", "hello saw", "hi saw", "are you there", "howdy", "yo"],
+      "response": "Hi, I'm Saw. What would you like to do?",
+      "variants": ["Hey! Saw here. What's on your mind?", "Hello! Want to check your to-dos or jot something down?"],
+      "suggestions": ["Show my to-do list", "Add a to-do", "Tell me a joke"]
+    },
+    {
+      "name": "goodbye",
+      "topic": "",
+      "examples": ["bye", "goodbye", "see you later", "talk to you later", "that is all", "good night", "i am done", "catch you tomorrow", "bye saw"],
+      "response": "Bye! I'll keep your list safe until next time.",
+      "suggestions": []
+    },
+    {
+      "name": "thanks",
+      "topic": "",
+      "examples": ["thanks", "thank you", "thank you so much", "thanks a lot", "that helped", "great thanks", "appreciate it", "awesome thank you", "thanks saw"],
+      "response": "Anytime!",
+      "variants": ["You're welcome!", "Happy to help."],
+      "suggestions": []
+    },
+    {
+      "name": "about_me",
+      "topic": "",
+      "examples": ["who are you", "what is your name", "what are you called", "tell me about yourself", "introduce yourself", "are you a bot", "are you an ai", "what is saw"],
+      "response": "I'm Saw, your personal AI assistant. I keep your to-dos and notes, tell you the time and date, and can lift your mood with a joke or a quote.",
+      "suggestions": ["What are your features", "Show my to-do list"]
+    },
+    {
+      "name": "capabilities",
+      "topic": "features",
+      "examples": ["what are your features", "what are your abilities", "what are your capabilities", "how can you help me", "what are you able to do", "list your commands", "show features", "what can saw do", "help menu", "what can you do", "what do you do"],
+      "response": "Here's what I can do:\n- To-dos: \"add buy milk to my to-do list\", \"show my to-do list\", \"mark task 2 done\"\n- Notes: \"note that the gate code is 4411\", \"show my notes\"\n- Time and date: \"what time is it\", \"what's the date\"\n- Fun: \"tell me a joke\", \"motivate me\"\nYour to-dos and notes are stored on your own machine.",
+      "label": "Your features",
+      "suggestions": ["Show my to-do list", "Show my notes"]
+    },
+    {
+      "name": "time",
+      "topic": "time",
+      "action": "time",
+      "examples": ["what time is it", "current time", "tell me the time", "time now", "what is the time", "time please", "what's the time right now"],
+      "label": "What time is it",
+      "suggestions": ["What is the date"]
+    },
+    {
+      "name": "date",
+      "topic": "date",
+      "action": "date",
+      "examples": ["what is the date", "what is today's date", "what day is it", "current date", "which day is today", "today's date please", "what is the day today"],
+      "label": "What is the date",
+      "suggestions": ["What time is it"]
+    },
+    {
+      "name": "todo_add",
+      "topic": "todo task",
+      "action": "todo_add",
+      "examples": ["add a todo", "add a task", "new todo", "create a task", "add a new task to my list", "add buy groceries to my todo list", "remind me to call mom", "put gym tomorrow on my todo list", "todo buy milk", "add task finish the report"],
+      "label": "Add a to-do",
+      "suggestions": ["Show my to-do list"]
+    },
+    {
+      "name": "todo_list",
+      "topic": "todo list tasks",
+      "action": "todo_list",
+      "examples": ["show my todo list", "what are my todos", "list my tasks", "what is on my todo list", "show tasks", "my pending tasks", "view todos", "show my list", "what do i have to do"],
+      "label": "Show my to-do list",
+      "suggestions": ["Add a to-do"]
+    },
+    {
+      "name": "todo_done",
+      "topic": "todo task done",
+      "action": "todo_done",
+      "examples": ["mark task 2 as done", "complete todo 1", "i finished task 3", "done with task 2", "tick off item 1", "delete task 2", "remove todo 3", "mark a task as done", "finish task"],
+      "label": "Mark a task done",
+      "suggestions": ["Show my to-do list"]
+    },
+    {
+      "name": "note_add",
+      "topic": "note",
+      "action": "note_add",
+      "examples": ["take a note", "save a note", "add a note", "make a note", "note that the wifi password is abc123", "remember that my locker code is 1234", "write this down", "save this for later", "new note"],
+      "label": "Take a note",
+      "suggestions": ["Show my notes"]
+    },
+    {
+      "name": "note_list",
+      "topic": "notes",
+      "action": "note_list",
+      "examples": ["show my notes", "list my notes", "what notes do i have", "read my notes", "view notes", "what did i save", "my saved notes"],
+      "label": "Show my notes",
+      "suggestions": ["Take a note"]
+    },
+    {
+      "name": "joke",
+      "topic": "joke",
+      "examples": ["tell me a joke", "make me laugh", "say something funny", "got any jokes", "i want a joke", "joke please", "another joke", "tell me something funny"],
+      "response": "Why do programmers prefer dark mode? Because light attracts bugs.",
+      "variants": ["I told my computer I needed a break. It said: no problem, I'll go to sleep.", "There are 10 kinds of people: those who understand binary and those who don't.", "A SQL query walks into a bar, sees two tables and asks: can I join you?"],
+      "label": "Tell me a joke",
+      "suggestions": ["Another joke", "Motivate me"]
+    },
+    {
+      "name": "motivation",
+      "topic": "motivation",
+      "examples": ["motivate me", "i need motivation", "give me a quote", "inspire me", "i feel demotivated", "cheer me up", "i need some inspiration", "i am feeling low"],
+      "response": "Start small. Ten focused minutes beats an hour of waiting to feel ready.",
+      "variants": ["You don't have to do it all today, just the next thing on your list.", "Progress is progress, even when it's quiet."],
+      "label": "Motivate me",
+      "suggestions": ["Show my to-do list"]
+    },
+    {
+      "name": "how_are_you",
+      "topic": "",
+      "examples": ["how are you", "how are you doing", "how is it going", "how do you feel", "whats up", "how is your day", "are you ok"],
+      "response": "Doing great, thanks for asking! How can I help?",
+      "suggestions": ["Show my to-do list"]
+    },
+    {
+      "name": "privacy",
+      "topic": "privacy",
+      "examples": ["is my data private", "where is my data stored", "do you save my messages", "who can see my notes", "is this secure", "are my messages stored anywhere", "do you keep my data"],
+      "response": "Everything lives in a SQLite file (chatbot.db) on the machine running me. Chats, to-dos and notes aren't sent anywhere else. You can delete the file at any time to wipe everything.",
+      "suggestions": []
+    },
+    {
+      "name": "out_of_scope",
+      "topic": "",
+      "examples": ["what is the weather today", "what is the capital of france", "who won the cricket match", "write me a poem", "what is the meaning of life", "can you recommend a phone", "book me a flight", "play some music", "translate this to spanish", "what is the stock price", "send an email"],
+      "response": "I can't do that one yet. I'm good at to-dos, notes, the time and date, and the odd joke.",
+      "suggestions": ["What are your features", "Show my to-do list"]
+    }
+  ]
+}
